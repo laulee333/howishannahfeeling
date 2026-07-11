@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="The official Hannah feeling status." />
+  <title>How Is Hannah Feeling?</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card" aria-live="polite">
+      <p class="eyebrow">The official live report</p>
+      <h1>How Is Hannah Feeling?</h1>
+
+      <div class="status-orb" id="statusOrb" aria-hidden="true"></div>
+      <p class="status" id="statusText">Loading…</p>
+      <p class="updated" id="updatedText"></p>
+
+      <button class="tiny-button" id="openAdmin">Hannah update portal</button>
+    </section>
+  </main>
+
+  <dialog id="adminDialog">
+    <form id="adminForm">
+      <button type="button" class="close" id="closeAdmin" aria-label="Close">×</button>
+      <p class="eyebrow">Authorized Hannah personnel only</p>
+      <h2>How are you feeling?</h2>
+
+      <label>
+        Password
+        <input id="password" type="password" autocomplete="current-password" required />
+      </label>
+
+      <div class="choices">
+        <button type="submit" name="status" value="bad" class="choice bad">Bad</button>
+        <button type="submit" name="status" value="okay" class="choice okay">Okay</button>
+        <button type="submit" name="status" value="good" class="choice good">Good</button>
+      </div>
+
+      <p class="message" id="message"></p>
+    </form>
+  </dialog>
+
+  <script src="/app.js"></script>
+</body>
+</html>
